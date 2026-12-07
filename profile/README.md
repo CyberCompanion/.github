@@ -96,11 +96,11 @@ CyberCompanion est fièrement utilisé par de nombreux serveurs Discord francoph
   <table>
     <tr>
       <td><strong>Serveurs</strong></td>
-      <td>193+</td>
+      <td>3+</td>
     </tr>
     <tr>
       <td><strong>Utilisateurs</strong></td>
-      <td>21 900+</td>
+      <td>13 800+</td>
     </tr>
     <tr>
       <td><strong>Commandes exécutées</strong></td>
